@@ -17,6 +17,7 @@ const Index = () => {
       <PortfolioSection />
       <ContactSection />
       <Footer />
+      <ScrollToTop />
     </div>
   );
 };
