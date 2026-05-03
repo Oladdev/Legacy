@@ -1,4 +1,4 @@
-import { ScrollReveal } from "@/hooks/useScrollReveal";
+import { ScrollReveal } from "@/components/ScrollReveal";
 
 const AboutSection = () => {
   return (

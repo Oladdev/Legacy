@@ -1,25 +1,10 @@
-import { ScrollReveal } from "@/hooks/useScrollReveal";
-
-const projects = [
-  {
-    title: "Brand Identity – Horizon Co.",
-    img: "https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&q=80",
-  },
-  {
-    title: "Web Design – Artisan Studio",
-    img: "https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&q=80",
-  },
-  {
-    title: "Logo Design – Evermore",
-    img: "https://images.unsplash.com/photo-1626785774573-4b799315345d?w=600&q=80",
-  },
-  {
-    title: "App Design – FitTrack",
-    img: "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&q=80",
-  },
-];
+import { ScrollReveal } from "@/components/ScrollReveal";
+import { PROJECTS } from "@/config/portfolio";
 
 const PortfolioSection = () => {
+  // Show only the first 4 projects as a preview on the landing page
+  const preview = PROJECTS.slice(0, 4);
+
   return (
     <section id="portfolio" className="py-24 bg-background">
       <div className="container mx-auto px-4">
@@ -36,7 +21,7 @@ const PortfolioSection = () => {
         </ScrollReveal>
 
         <div className="grid sm:grid-cols-2 gap-6">
-          {projects.map((project, i) => (
+          {preview.map((project, i) => (
             <ScrollReveal key={project.title} delay={`${i * 100}ms`}>
               <div className="group relative rounded-xl overflow-hidden shadow-md cursor-pointer">
                 <img
@@ -52,6 +37,18 @@ const PortfolioSection = () => {
             </ScrollReveal>
           ))}
         </div>
+
+        {/* View All link */}
+        <ScrollReveal>
+          <div className="text-center mt-12">
+            <a
+              href="/portfolio"
+              className="inline-block bg-primary text-primary-foreground font-semibold px-8 py-3 rounded-lg hover:bg-accent hover:text-accent-foreground transition-colors duration-200 text-base"
+            >
+              View All Projects →
+            </a>
+          </div>
+        </ScrollReveal>
       </div>
     </section>
   );

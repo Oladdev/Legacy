@@ -1,18 +1,16 @@
+import { HERO_STATS } from "@/config/stats";
+
 const HeroSection = () => {
   return (
-    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Video background */}
-      <video
-        autoPlay
-        muted
-        loop
-        playsInline
-        className="absolute inset-0 w-full h-full object-cover"
-        src="https://ik.imagekit.io/umdiwr6ma/tlp%20muse%20v3%20(1).mp4?updatedAt=1735318547453"
-      />
+    <section id="home" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-primary">
+      {/* Animated gradient background */}
+      <div className="absolute inset-0 bg-gradient-to-br from-primary via-primary/90 to-accent/20 animate-gradient" />
 
-      {/* Overlay */}
-      <div className="absolute inset-0 bg-primary/80" />
+      {/* Subtle pattern overlay */}
+      <div className="absolute inset-0 opacity-[0.03]" style={{
+        backgroundImage: `radial-gradient(circle at 1px 1px, white 1px, transparent 0)`,
+        backgroundSize: '40px 40px',
+      }} />
 
       {/* Content */}
       <div className="relative z-10 container mx-auto px-4 text-center">
@@ -25,7 +23,7 @@ const HeroSection = () => {
         </p>
 
         <a
-          href="#portfolio"
+          href="/portfolio"
           className="inline-block bg-accent text-accent-foreground font-semibold px-8 py-4 rounded-lg hover:opacity-90 transition-opacity duration-200 text-lg animate-fade-slide-up"
         >
           View Portfolio
@@ -33,11 +31,7 @@ const HeroSection = () => {
 
         {/* Stats */}
         <div className="mt-16 flex flex-wrap justify-center gap-12 animate-fade-slide-up" style={{ animationDelay: "0.3s" }}>
-          {[
-            { value: "50+", label: "Projects Completed" },
-            { value: "7", label: "Creative Services" },
-            { value: "100%", label: "Client Satisfaction" },
-          ].map((stat) => (
+          {HERO_STATS.map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="text-3xl md:text-4xl font-bold text-accent">{stat.value}</div>
               <div className="text-sm text-primary-foreground/70 mt-1">{stat.label}</div>

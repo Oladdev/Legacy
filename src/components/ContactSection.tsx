@@ -1,18 +1,24 @@
 import { useState } from "react";
-import { ScrollReveal } from "@/hooks/useScrollReveal";
+import { ScrollReveal } from "@/components/ScrollReveal";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
-import { useToast } from "@/hooks/use-toast";
+import { MessageCircle } from "lucide-react";
+
+// TODO: Replace with your actual WhatsApp number (with country code, no spaces/dashes)
+const WHATSAPP_NUMBER = "2348000000000";
 
 const ContactSection = () => {
-  const { toast } = useToast();
   const [form, setForm] = useState({ name: "", email: "", message: "" });
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    toast({ title: "Message sent!", description: "We'll get back to you soon." });
-    setForm({ name: "", email: "", message: "" });
+
+    const text = `Hi, I'm *${form.name}*\nEmail: ${form.email}\n\n${form.message}`;
+    const encoded = encodeURIComponent(text);
+    const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encoded}`;
+
+    window.open(url, "_blank", "noopener,noreferrer");
   };
 
   return (
@@ -52,10 +58,11 @@ const ContactSection = () => {
             />
             <Button
               type="submit"
-              className="w-full bg-primary text-primary-foreground hover:bg-accent hover:text-accent-foreground transition-colors font-semibold text-base py-3"
+              className="w-full bg-[#25D366] text-white hover:bg-[#1ebe57] transition-colors font-semibold text-base py-3 gap-2"
               size="lg"
             >
-              Send Message
+              <MessageCircle size={20} />
+              Send via WhatsApp
             </Button>
           </form>
         </ScrollReveal>

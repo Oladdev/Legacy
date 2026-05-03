@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, ReactNode } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export function useScrollReveal() {
   const ref = useRef<HTMLDivElement>(null);
@@ -20,26 +20,4 @@ export function useScrollReveal() {
   }, []);
 
   return { ref, isVisible };
-}
-
-interface RevealProps {
-  children: ReactNode;
-  className?: string;
-  delay?: string;
-}
-
-export function ScrollReveal({ children, className = "", delay = "" }: RevealProps) {
-  const { ref, isVisible } = useScrollReveal();
-
-  return (
-    <div
-      ref={ref}
-      className={`transition-all duration-700 ${
-        isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-8"
-      } ${className}`}
-      style={{ transitionDelay: delay }}
-    >
-      {children}
-    </div>
-  );
 }

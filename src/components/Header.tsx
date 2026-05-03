@@ -1,14 +1,7 @@
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 import logoImg from "@/assets/Logo.png";
-
-const navLinks = [
-  { label: "Home", href: "#home" },
-  { label: "About", href: "#about" },
-  { label: "Services", href: "#services" },
-  { label: "Portfolio", href: "#portfolio" },
-  { label: "Contact", href: "#contact" },
-];
+import { NAV_LINKS } from "@/config/navigation";
 
 const Header = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -23,7 +16,7 @@ const Header = () => {
 
         {/* Desktop nav */}
         <nav className="hidden md:flex items-center gap-8">
-          {navLinks.map((link) => (
+          {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}
@@ -39,6 +32,8 @@ const Header = () => {
           className="md:hidden text-foreground"
           onClick={() => setMenuOpen(!menuOpen)}
           aria-label="Toggle menu"
+          aria-expanded={menuOpen}
+          aria-controls="mobile-navigation"
         >
           {menuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -46,8 +41,8 @@ const Header = () => {
 
       {/* Mobile nav */}
       {menuOpen && (
-        <nav className="md:hidden bg-background border-t border-border animate-fade-slide-down">
-          {navLinks.map((link) => (
+        <nav id="mobile-navigation" className="md:hidden bg-background border-t border-border animate-fade-slide-down">
+          {NAV_LINKS.map((link) => (
             <a
               key={link.href}
               href={link.href}

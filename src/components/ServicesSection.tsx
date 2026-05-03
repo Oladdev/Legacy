@@ -1,15 +1,5 @@
-import { Palette, FileImage, Globe, Smartphone, Code, Youtube, Layers } from "lucide-react";
-import { ScrollReveal } from "@/hooks/useScrollReveal";
-
-const services = [
-  { icon: Palette, title: "Logo Design", desc: "Memorable logos that define your brand identity." },
-  { icon: FileImage, title: "Flyer Design", desc: "Eye-catching flyers for events and promotions." },
-  { icon: Globe, title: "Web Design", desc: "Beautiful, responsive websites that convert." },
-  { icon: Code, title: "Web Development", desc: "Clean, performant code that powers your site." },
-  { icon: Smartphone, title: "App Design", desc: "Intuitive mobile app interfaces users love." },
-  { icon: Youtube, title: "YouTube Thumbnails", desc: "Thumbnails that boost clicks and views." },
-  { icon: Layers, title: "Branding", desc: "Complete brand identities from strategy to execution." },
-];
+import { ScrollReveal } from "@/components/ScrollReveal";
+import { SERVICES } from "@/config/services";
 
 const ServicesSection = () => {
   return (
@@ -28,7 +18,7 @@ const ServicesSection = () => {
         </ScrollReveal>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {services.map((service, i) => (
+          {SERVICES.map((service, i) => (
             <ScrollReveal key={service.title} delay={`${i * 80}ms`}>
               <div className="bg-card border border-border rounded-xl p-6 shadow-sm hover:shadow-md hover:-translate-y-1 transition-all duration-300 border-l-4 border-l-accent">
                 <service.icon className="text-accent mb-4" size={32} />
