@@ -93,12 +93,7 @@ export const PROJECTS: Project[] = [
     category: "logo",
     assets: ["/assets/projects/fluxora-logo.webp"],
   },
-  {
-    title: "Reinaz Realty",
-    img: "/assets/projects/reinaz-realty-logo.webp",
-    category: "logo",
-    assets: ["/assets/projects/reinaz-realty-logo.webp"],
-  },
+
   {
     title: "Udeme Air Transport",
     img: "/assets/projects/udeme-air-transport.webp",
@@ -166,7 +161,7 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
-    title: "Logo Concept - Minimal Set",
+    title: "Logo Concept - Reinaz Realty",
     img: "/assets/projects/logos/20260418-025305-png.webp",
     category: "logo",
     assets: [
@@ -177,13 +172,7 @@ export const PROJECTS: Project[] = [
       "/assets/projects/logos/20260418-025836-png.webp",
       "/assets/projects/logos/20260418-030437-png.webp",
       "/assets/projects/logos/20260418-030633-png.webp",
-    ],
-  },
-  {
-    title: "Logo Concept - Camera Brand",
-    img: "/assets/projects/logos/img-6609-1-jpg.webp",
-    category: "logo",
-    assets: ["/assets/projects/logos/img-6609-1-jpg.webp"],
+      "/assets/projects/reinaz-realty-logo.webp"],
   },
   {
     title: "Logo Concept - Portrait",
