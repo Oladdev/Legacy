@@ -115,267 +115,257 @@ export const PROJECTS_DATA = [
     "category": "Logo"
   },
   {
-    "title": "Neolink Technologies Flyer",
-    "img": "/assets/projects/logos/neolink-technologies-flyer-jpg.webp",
-    "category": "Logo"
-  },
-  {
-    "title": "Trinex Technologies",
-    "img": "/assets/projects/logos/trinex-technologies-png.webp",
-    "category": "Logo"
-  },
-  {
-    "title": "Flyer Design 26",
+    "title": "Flyer Design 24",
     "img": "/assets/projects/flyers/1000752934-1-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 27",
+    "title": "Flyer Design 25",
     "img": "/assets/projects/flyers/1000753460-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 28",
+    "title": "Flyer Design 26",
     "img": "/assets/projects/flyers/1000763463-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 29",
+    "title": "Flyer Design 27",
     "img": "/assets/projects/flyers/1-20260212-093425-0000-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 30",
+    "title": "Flyer Design 28",
     "img": "/assets/projects/flyers/20250119-001330-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 31",
+    "title": "Flyer Design 29",
     "img": "/assets/projects/flyers/20250122-182036-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 32",
+    "title": "Flyer Design 30",
     "img": "/assets/projects/flyers/20250126-144220-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 33",
+    "title": "Flyer Design 31",
     "img": "/assets/projects/flyers/20250127-133255-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 34",
+    "title": "Flyer Design 32",
     "img": "/assets/projects/flyers/20250131-151100-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 35",
+    "title": "Flyer Design 33",
     "img": "/assets/projects/flyers/20250224-105939-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 36",
+    "title": "Flyer Design 34",
     "img": "/assets/projects/flyers/20250302-202304-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 37",
+    "title": "Flyer Design 35",
     "img": "/assets/projects/flyers/20250614-182923-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 38",
+    "title": "Flyer Design 36",
     "img": "/assets/projects/flyers/20250714-164810-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 39",
+    "title": "Flyer Design 37",
     "img": "/assets/projects/flyers/20250728-174050-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 40",
+    "title": "Flyer Design 38",
     "img": "/assets/projects/flyers/20250729-023955-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 41",
+    "title": "Flyer Design 39",
     "img": "/assets/projects/flyers/20250729-084012-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 42",
+    "title": "Flyer Design 40",
     "img": "/assets/projects/flyers/20250731-173425-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 43",
+    "title": "Flyer Design 41",
     "img": "/assets/projects/flyers/20250805-160636-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 44",
+    "title": "Flyer Design 42",
     "img": "/assets/projects/flyers/20250807-121246-1-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 45",
+    "title": "Flyer Design 43",
     "img": "/assets/projects/flyers/20250808-224323-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 46",
+    "title": "Flyer Design 44",
     "img": "/assets/projects/flyers/20250826-011703-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 47",
+    "title": "Flyer Design 45",
     "img": "/assets/projects/flyers/20250830-021136-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 48",
+    "title": "Flyer Design 46",
     "img": "/assets/projects/flyers/20250830-113351-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 49",
+    "title": "Flyer Design 47",
     "img": "/assets/projects/flyers/20250902-162354-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 50",
+    "title": "Flyer Design 48",
     "img": "/assets/projects/flyers/20251103-105611-1-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 51",
+    "title": "Flyer Design 49",
     "img": "/assets/projects/flyers/20251103-105611-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 52",
+    "title": "Flyer Design 50",
     "img": "/assets/projects/flyers/20251127-234641-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 53",
+    "title": "Flyer Design 51",
     "img": "/assets/projects/flyers/20251128-133510-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 54",
+    "title": "Flyer Design 52",
     "img": "/assets/projects/flyers/20251129-162712-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 55",
+    "title": "Flyer Design 53",
     "img": "/assets/projects/flyers/20251203-202511-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 56",
+    "title": "Flyer Design 54",
     "img": "/assets/projects/flyers/20251221-181039-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 57",
+    "title": "Flyer Design 55",
     "img": "/assets/projects/flyers/20251230-161920-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 58",
+    "title": "Flyer Design 56",
     "img": "/assets/projects/flyers/20260104-224329-png.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 59",
+    "title": "Flyer Design 57",
     "img": "/assets/projects/flyers/20260106-193902-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 60",
+    "title": "Flyer Design 58",
     "img": "/assets/projects/flyers/20260120-140941-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 61",
+    "title": "Flyer Design 59",
     "img": "/assets/projects/flyers/20260124-162921-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 62",
+    "title": "Flyer Design 60",
     "img": "/assets/projects/flyers/20260127-122231-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 63",
+    "title": "Flyer Design 61",
     "img": "/assets/projects/flyers/20260201-094128-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 64",
+    "title": "Flyer Design 62",
     "img": "/assets/projects/flyers/20260201-095142-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 65",
+    "title": "Flyer Design 63",
     "img": "/assets/projects/flyers/20260221-031231-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 66",
+    "title": "Flyer Design 64",
     "img": "/assets/projects/flyers/20260228-181717-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 67",
+    "title": "Flyer Design 65",
     "img": "/assets/projects/flyers/20260301-204007-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 68",
+    "title": "Flyer Design 66",
     "img": "/assets/projects/flyers/20260313-164835-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 69",
+    "title": "Flyer Design 67",
     "img": "/assets/projects/flyers/20260331-225108-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 70",
+    "title": "Flyer Design 68",
     "img": "/assets/projects/flyers/20260401-181320-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 71",
+    "title": "Flyer Design 69",
     "img": "/assets/projects/flyers/20260404-153117-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 72",
+    "title": "Flyer Design 70",
     "img": "/assets/projects/flyers/20260406-194743-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 73",
+    "title": "Flyer Design 71",
     "img": "/assets/projects/flyers/20260425-171452-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 74",
+    "title": "Flyer Design 72",
     "img": "/assets/projects/flyers/20260426-150417-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 75",
+    "title": "Flyer Design 73",
     "img": "/assets/projects/flyers/20260430-093648-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Flyer Design 76",
+    "title": "Flyer Design 74",
     "img": "/assets/projects/flyers/2-20260325-014805-0001-1-jpg.webp",
     "category": "Flyer"
   },
@@ -385,28 +375,8 @@ export const PROJECTS_DATA = [
     "category": "Flyer"
   },
   {
-    "title": "Hugs And Cuddles International School",
-    "img": "/assets/projects/flyers/hugs-and-cuddles-international-school-20260211-214648-0000-jpg.webp",
-    "category": "Flyer"
-  },
-  {
-    "title": "Hugs And Cuddles International School",
-    "img": "/assets/projects/flyers/hugs-and-cuddles-international-school-20260211-214900-0000-1-jpg.webp",
-    "category": "Flyer"
-  },
-  {
-    "title": "Kally Beauty Touch",
-    "img": "/assets/projects/flyers/kally-beauty-touch-20260207-221757-0000-jpg.webp",
-    "category": "Flyer"
-  },
-  {
     "title": "New2",
     "img": "/assets/projects/flyers/new2-jpg.webp",
-    "category": "Flyer"
-  },
-  {
-    "title": "Nigerian Women In Information Technology",
-    "img": "/assets/projects/flyers/nigerian-women-in-information-technology-20260420-072632-0000-jpg.webp",
     "category": "Flyer"
   },
   {
@@ -415,12 +385,41 @@ export const PROJECTS_DATA = [
     "category": "Flyer"
   },
   {
+    "title": "NeoLink",
+    "img": "/assets/projects/logos/neolink-technologies-flyer-jpg.webp",
+    "category": "Logo"
+  },
+  {
+    "title": "Trinex",
+    "img": "/assets/projects/logos/trinex-technologies-png.webp",
+    "category": "Logo"
+  },
+  {
+    "title": "Hugs and Cuddles Identity",
+    "img": "/assets/projects/flyers/hugs-and-cuddles-international-school-20260211-214648-0000-jpg.webp",
+    "category": "Flyer",
+    "gallery": [
+      "/assets/projects/flyers/hugs-and-cuddles-international-school-20260211-214648-0000-jpg.webp",
+      "/assets/projects/flyers/hugs-and-cuddles-international-school-20260211-214900-0000-1-jpg.webp"
+    ]
+  },
+  {
+    "title": "Kally Beauty",
+    "img": "/assets/projects/flyers/kally-beauty-touch-20260207-221757-0000-jpg.webp",
+    "category": "Flyer"
+  },
+  {
+    "title": "Nigerian Women",
+    "img": "/assets/projects/flyers/nigerian-women-in-information-technology-20260420-072632-0000-jpg.webp",
+    "category": "Flyer"
+  },
+  {
     "title": "Walk Your Path",
     "img": "/assets/projects/flyers/walk-your-path-20260327-114550-0000-jpg.webp",
     "category": "Flyer"
   },
   {
-    "title": "Women Conference Church Flyer – Christian Women Empowerment Event Poster",
+    "title": "Women Conference",
     "img": "/assets/projects/flyers/women-conference-church-flyer-christian-women-empowerment-event-poster-20260415-234820-0000-jpg.webp",
     "category": "Flyer"
   }
