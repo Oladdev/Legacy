@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { MessageCircle } from "lucide-react";
 
 // TODO: Replace with your actual WhatsApp number (with country code, no spaces/dashes)
-const WHATSAPP_NUMBER = "2348000000000";
+const WHATSAPP_NUMBER = "2347060791756";
 
 const ContactSection = () => {
   const [form, setForm] = useState({ name: "", email: "", message: "" });
